@@ -11,7 +11,7 @@
 	{
 		"id": 2,
 		"title": "Multimodal Ventures news page 1",
-		"image": "https://raw.githubusercontent.com/johnbuatti/qrcodewebsite_jjb/refs/heads/main/logos//News_Top.png",
+		"image": "https://raw.githubusercontent.com/johnbuatti/qrcodewebsite_jjb/refs/heads/main/logos/News_Top.png",
 		"image_width": 1268,
 		"image_height": 1360,
 		"sortorder": 2,
@@ -20,7 +20,7 @@
 	{
 		"id": 3,
 		"title": "Multimodal Ventures news page 2",
-		"image": "https://raw.githubusercontent.com/johnbuatti/qrcodewebsite_jjb/refs/heads/main/logos//News_Bottom.png",
+		"image": "https://raw.githubusercontent.com/johnbuatti/qrcodewebsite_jjb/refs/heads/main/logos/News_Bottom.png",
 		"image_width": 1268,
 		"image_height": 1360,
 		"sortorder": 3,
