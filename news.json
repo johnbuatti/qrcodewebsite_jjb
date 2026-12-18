@@ -112,9 +112,8 @@
     "date_label": "[Date]",
     "sortorder": 6,
     "public": true,
-    "image": "https://raw.githubusercontent.com/johnbuatti/qrcodewebsite_jjb/main/news_media/sygaldry_in_the_news.png",
-    "image_alt": "Press article headlined “Earth VC Participates in $139M Sygaldry Round to Advance Energy-Efficient AI”, dated 21 April 2026, over a photograph of three Sygaldry founders in red company T-shirts.",
-    "image_position": "left"
+    "logo": "https://raw.githubusercontent.com/johnbuatti/qrcodewebsite_jjb/refs/heads/main/logos/sygaldry.png",
+    "logo_alt": "Sygaldry logo"
   },
   {
     "id": 7,
@@ -125,8 +124,8 @@
     "date_label": "[Date]",
     "sortorder": 7,
     "public": true,
-    "image": "https://raw.githubusercontent.com/johnbuatti/qrcodewebsite_jjb/main/news_media/gcai_in_the_news.png",
-    "image_alt": "Line chart titled “GC AI: From $1M to $40M ARR in 19 months”, plotting GC AI’s revenue growth against Scale, Cloudflare, Glean, Databricks and Twilio."
+    "logo": "https://raw.githubusercontent.com/johnbuatti/qrcodewebsite_jjb/refs/heads/main/logos/gc-ai.png",
+    "logo_alt": "GC AI logo"
   }
 ]
 
