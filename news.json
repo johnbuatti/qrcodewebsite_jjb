@@ -13,7 +13,7 @@
     "link": "https://cboe-1.wistia.com/s/om1ndb2b6e4hwec?wvideo=rbtjrhisnb",
     "sortorder": 1,
     "public": true,
-    "image": "/media/news/opening_bell.png",
+    "image": "https://raw.githubusercontent.com/johnbuatti/qrcodewebsite_jjb/main/news_media/opening_bell.png",
     "image_alt": "The Multimodal Ventures team on the Cboe balcony in Chicago, applauding as the Opening Bell is rung beneath Cboe and Multimodal banners."
   },
   {
@@ -54,7 +54,7 @@
     "tag": "BATCH REPORT",
     "date": "2026-07-01",
     "date_label": "Q3 2026",
-    "image": "/media/news/cosmic.jpg",
+    "image": "https://raw.githubusercontent.com/johnbuatti/qrcodewebsite_jjb/main/news_media/cosmic.jpg",
     "image_alt": "Cosmic Robotics heavy-lift robot at S26 Demo Day",
     "sortorder": 3,
     "public": true,
@@ -68,7 +68,7 @@
     "tag": "PORTFOLIO",
     "date": "2026-07-01",
     "date_label": "Q3 2026",
-    "image": "/media/news/starship.jpg",
+    "image": "https://raw.githubusercontent.com/johnbuatti/qrcodewebsite_jjb/main/news_media/starship.jpg",
     "image_alt": "Starship launch",
     "sortorder": 4,
     "public": true
@@ -128,4 +128,3 @@
     "public": true
   }
 ]
-
