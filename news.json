@@ -106,26 +106,29 @@
   {
     "id": 6,
     "title": "Sygaldry raises $139M for quantum-accelerated AI infrastructure",
-    "summary": "[One or two lines on the round: who led it and what the money is for.]",
+    "summary": "",
     "category": "portfolio",
     "tag": "FUNDING",
-    "date_label": "[Date]",
+    "date_label": "",
     "sortorder": 6,
     "public": true,
     "logo": "https://raw.githubusercontent.com/johnbuatti/qrcodewebsite_jjb/refs/heads/main/logos/sygaldry.png",
-    "logo_alt": "Sygaldry logo"
+    "logo_alt": "Sygaldry logo",
+    "link": "https://asiatechdaily.com/earth-vc-participates-in-139m-sygaldry-round-to-advance-energy-efficient-ai/"
   },
   {
     "id": 7,
     "title": "GC AI grows from $1M to $40M ARR in 19 months",
-    "summary": "[One or two lines on what is driving the growth.]",
+    "summary": "",
     "category": "portfolio",
     "tag": "GROWTH",
-    "date_label": "[Date]",
+    "date_label": "",
     "sortorder": 7,
     "public": true,
     "logo": "https://raw.githubusercontent.com/johnbuatti/qrcodewebsite_jjb/refs/heads/main/logos/gc-ai.png",
-    "logo_alt": "GC AI logo"
+    "logo_alt": "GC AI logo",
+    "link": "https://finance.yahoo.com/technology/ai/articles/gc-ai-hits-40-million-151500505.html"
   }
 ]
+
 
