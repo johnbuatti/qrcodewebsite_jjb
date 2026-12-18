@@ -10,10 +10,11 @@
     "date_label": "Dec 7, 2026",
     "video_provider": "wistia",
     "video_id": "rbtjrhisnb",
-    "cover_placeholder": "Cboe Opening Bell photo or video still",
     "link": "https://cboe-1.wistia.com/s/om1ndb2b6e4hwec?wvideo=rbtjrhisnb",
     "sortorder": 1,
-    "public": true
+    "public": true,
+    "image": "/media/news/opening_bell.png",
+    "image_alt": "The Multimodal Ventures team on the Cboe balcony in Chicago, applauding as the Opening Bell is rung beneath Cboe and Multimodal banners."
   },
   {
     "id": 2,
