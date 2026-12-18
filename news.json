@@ -1,29 +1,130 @@
 [
-	{
-		"id": 1,
-		"title": "Multimodal Ventures | Opening Bell 12-07-26",
-		"video_provider": "wistia",
-		"video_id": "rbtjrhisnb",
-		"link": "https://cboe-1.wistia.com/s/om1ndb2b6e4hwec?wvideo=rbtjrhisnb",
-		"sortorder": 1,
-		"public": true
-	},
-	{
-		"id": 2,
-		"title": "Multimodal Ventures news page 1",
-		"image": "https://raw.githubusercontent.com/johnbuatti/qrcodewebsite_jjb/refs/heads/main/logos/News_Top.png",
-		"image_width": 1268,
-		"image_height": 1360,
-		"sortorder": 2,
-		"public": true
-	},
-	{
-		"id": 3,
-		"title": "Multimodal Ventures news page 2",
-		"image": "https://raw.githubusercontent.com/johnbuatti/qrcodewebsite_jjb/refs/heads/main/logos/News_Bottom.png",
-		"image_width": 1268,
-		"image_height": 1360,
-		"sortorder": 3,
-		"public": true
-	}
+  {
+    "id": 1,
+    "title": "Multimodal Ventures rings the Opening Bell at Cboe",
+    "summary": "Our team opened the trading day at Cboe in Chicago.",
+    "category": "portfolio",
+    "tag": "FEATURED",
+    "featured": true,
+    "date": "2026-12-07",
+    "date_label": "Dec 7, 2026",
+    "video_provider": "wistia",
+    "video_id": "rbtjrhisnb",
+    "cover_placeholder": "Cboe Opening Bell photo or video still",
+    "link": "https://cboe-1.wistia.com/s/om1ndb2b6e4hwec?wvideo=rbtjrhisnb",
+    "sortorder": 1,
+    "public": true
+  },
+  {
+    "id": 2,
+    "title": "S26: The batch in numbers",
+    "summary": "231 startups, nearly four times the usual share of industrial companies, and more revenue at Demo Day.",
+    "category": "batch",
+    "tag": "BATCH REPORT",
+    "date": "2026-07-01",
+    "date_label": "Q3 2026",
+    "stats": [
+      {
+        "value": "231",
+        "label": "startups in S26"
+      },
+      {
+        "value": "~23%",
+        "label": "industrials, vs 6% five-year avg"
+      },
+      {
+        "value": "~19%",
+        "label": "solo founders"
+      },
+      {
+        "value": "~$20K",
+        "label": "median monthly revenue at Demo Day"
+      }
+    ],
+    "sortorder": 2,
+    "public": true,
+    "link": "/news/q3-2026"
+  },
+  {
+    "id": 3,
+    "title": "Robotics arrives, defense takes off",
+    "summary": "About 28 S26 companies build robots or the tools around them, and nine take on the drone threat. Cosmic Robotics, Datoric and Isengard Industries are part of this wave.",
+    "category": "batch",
+    "tag": "BATCH REPORT",
+    "date": "2026-07-01",
+    "date_label": "Q3 2026",
+    "image": "/media/news/cosmic.jpg",
+    "image_alt": "Cosmic Robotics heavy-lift robot at S26 Demo Day",
+    "sortorder": 3,
+    "public": true,
+    "link": "/news/q3-2026"
+  },
+  {
+    "id": 4,
+    "title": "The railroad to space",
+    "summary": "Starship reached orbit. Cosmic Robotics is getting ready to ride it, starting with heavy-lift robots installing solar panels across the U.S.",
+    "category": "portfolio",
+    "tag": "PORTFOLIO",
+    "date": "2026-07-01",
+    "date_label": "Q3 2026",
+    "image": "/media/news/starship.jpg",
+    "image_alt": "Starship launch",
+    "sortorder": 4,
+    "public": true
+  },
+  {
+    "id": 5,
+    "title": "Our takeaways from S26",
+    "summary": "Hardware became the headline, solo founders are shipping more software, and “AI for X” is turning into “AI-run X.”",
+    "category": "batch",
+    "tag": "BATCH REPORT",
+    "date": "2026-07-01",
+    "date_label": "Q3 2026",
+    "stats": [
+      {
+        "value": "13→23%",
+        "label": "industrials, in one quarter"
+      },
+      {
+        "value": "1 in 5",
+        "label": "companies with a single founder"
+      },
+      {
+        "value": "~5%",
+        "label": "consumer, led by hardware"
+      },
+      {
+        "value": "116K",
+        "label": "GitHub stars for Graphify Labs"
+      }
+    ],
+    "sortorder": 5,
+    "public": true,
+    "link": "/news/q3-2026"
+  },
+  {
+    "id": 6,
+    "title": "Sygaldry raises $139M for quantum-accelerated AI infrastructure",
+    "summary": "[One or two lines on the round: who led it and what the money is for.]",
+    "category": "portfolio",
+    "tag": "FUNDING",
+    "date_label": "[Date]",
+    "logo": "https://raw.githubusercontent.com/johnbuatti/qrcodewebsite_jjb/refs/heads/main/logos/sygaldry.png",
+    "logo_alt": "Sygaldry logo",
+    "sortorder": 6,
+    "public": true
+  },
+  {
+    "id": 7,
+    "title": "GC AI grows from $1M to $40M ARR in 19 months",
+    "summary": "[One or two lines on what is driving the growth.]",
+    "category": "portfolio",
+    "tag": "GROWTH",
+    "date_label": "[Date]",
+    "logo": "https://raw.githubusercontent.com/johnbuatti/qrcodewebsite_jjb/refs/heads/main/logos/gc-ai.png",
+    "logo_alt": "GC AI logo",
+    "sortorder": 7,
+    "public": true
+  }
 ]
+
